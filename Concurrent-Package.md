@@ -1,1 +1,1 @@
-Welcome to the be-was wiki!
+Java Concurrent는 여러 스레드를 활용하여 프로그램을 구현할 때 사용 가능한 적절한 도구입니다.
